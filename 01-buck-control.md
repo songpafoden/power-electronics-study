@@ -43,4 +43,4 @@ if (duty > 1.0) duty = 1.0;
 
 The control runs every 20 µs, but the comparison with the triangle wave runs at every simulation step. Otherwise the switching edges would land at the wrong time.
 
-**Next:** [From diode bridge to Vienna →](02-rectifier-roadmap.md)
+**Next:** [Boost and buck-boost control →](05-boost-and-buck-boost.md)

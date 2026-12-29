@@ -13,12 +13,14 @@ With the same 5 mH inductor and 2 kW load, moving from a 2-level rectifier to a 
 | | Topic | You will find |
 |---|---|---|
 | 🔋 | [Buck converter control](01-buck-control.md) | Why two loops, and how I chose the current gains |
+| 🔼 | [Boost and buck-boost control](05-boost-and-buck-boost.md) | Why the output first moves the wrong way |
 | 🪜 | [From diode bridge to Vienna](02-rectifier-roadmap.md) | Six steps, one new idea each |
 | 🎛️ | [Vienna rectifier control](03-vienna-control.md) | Clarke, Park, PLL, PI, balancing and PWM |
 | 🛡️ | [Software protection](04-protection.md) | Six fault checks and what code cannot stop |
+| 🔌 | [First signals from a real DSP](06-dsp-gpio-toggle.md) | Timer interrupt on a TI F28377S, checked on an oscilloscope |
 
 ## 🔍 About the numbers
 
-Everything here is **simulation or hand calculation**, not hardware measurement. Values marked *calculated* did not come from PSIM.
+The converter results are **simulation or hand calculation**, not hardware measurement. Only the DSP note was measured on a real chip. Values marked *calculated* did not come from PSIM.
 
 These notes contain no company code, circuits, documents or test data.
