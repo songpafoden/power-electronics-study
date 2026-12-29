@@ -10,6 +10,12 @@ The other notes are simulations. Here I ran code on a TI **TMS320F28377S** and c
 | Time between changes | 1 s | ≈ 1 s |
 | The two outputs | always opposite | always opposite |
 
+## The wiring
+
+<img src="images/circuit-dsp-gpio.svg" width="100%" alt="GPIO89 and GPIO90 go through header J1 pins 17 and 18 to two oscilloscope probes; both ground clips go to board ground">
+
+The probes only measure voltage, so no extra parts are needed. I did not record which probe was on which channel.
+
 ## Let the timer wait, not the CPU
 
 A delay loop would keep the CPU busy doing nothing. A hardware timer counts instead, and the main loop stays free.
