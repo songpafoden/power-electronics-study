@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-label="Wiring diagram: DSP pins to oscilloscope" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Wiring diagram: DSP pins to oscilloscope</title><style>.t{font-size:20px;font-weight:700;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.s{font-size:13px;fill:#666}.v{font-size:13px;font-weight:600;fill:#191919}.q{font-size:12px;font-weight:600;fill:#7b3f94}.w{fill:none;stroke:#191919;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}.x{fill:#fff;stroke:#191919;stroke-width:1.8}.m{fill:#f3e8f7;stroke:#bf8bd3;stroke-width:1.2}.p{fill:none;stroke:#bf8bd3;stroke-width:2}</style><rect width="900" height="330" rx="14" fill="#fff" stroke="#e7e7e7"/>
+<text x="20" y="36" class="t">DSP outputs to the oscilloscope</text>
+<rect x="40" y="66" width="220" height="210" rx="8" class="x"/>
+<text x="60" y="96" class="b">TMS320F28377S</text>
+<text x="244" y="135" class="v" text-anchor="end">GPIO89</text>
+<text x="244" y="185" class="v" text-anchor="end">GPIO90</text>
+<text x="244" y="235" class="v" text-anchor="end">GND</text>
+<path class="w" d="M260 130H400M260 180H400M260 230H400"/>
+<rect x="400" y="66" width="90" height="210" rx="8" class="x"/>
+<text x="445" y="96" class="b" text-anchor="middle">J1</text>
+<rect x="418" y="118" width="54" height="24" rx="12" class="m"/><text x="445" y="134" class="q" text-anchor="middle">17</text>
+<rect x="418" y="168" width="54" height="24" rx="12" class="m"/><text x="445" y="184" class="q" text-anchor="middle">18</text>
+<rect x="418" y="218" width="54" height="24" rx="12" class="m"/><text x="445" y="234" class="q" text-anchor="middle">19, 20</text>
+<path class="p" d="M490 130H640M490 180H640"/>
+<path class="w" d="M490 230H640"/>
+<text x="565" y="121" class="s" text-anchor="middle">probe tip</text>
+<text x="565" y="171" class="s" text-anchor="middle">probe tip</text>
+<text x="565" y="221" class="s" text-anchor="middle">both ground clips</text>
+<circle cx="565" cy="230" r="3.2" fill="#191919"/>
+<path class="w" d="M565 230V248M551 248H579M556 253H574M561 258H569"/>
+<rect x="640" y="66" width="220" height="210" rx="8" class="x"/>
+<text x="660" y="96" class="b">Oscilloscope</text>
+<text x="656" y="135" class="v">Probe A</text>
+<text x="656" y="185" class="v">Probe B</text>
+<text x="656" y="235" class="v">Ground</text>
+<path class="p" d="M740 138H765V120H790V138H815V120H840"/>
+<path class="p" d="M740 170H765V188H790V170H815V188H840"/>
+<text x="20" y="312" class="s">Output level: about 0 or 3.3 V. J1 is the pin header on the board</text>
+</svg>
