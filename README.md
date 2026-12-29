@@ -19,7 +19,18 @@ With the same 5 mH inductor and 2 kW load, moving from a 2-level rectifier to a 
 | 🛡️ | [Software protection](04-protection.md) | Six fault checks and what code cannot stop |
 | 🔌 | [First signals from a real DSP](06-dsp-gpio-toggle.md) | Timer interrupt on a TI F28377S, checked on an oscilloscope |
 
-**Code:** [one controller for buck, boost and buck-boost](code/converter_control.c), written in C for PSIM.
+## 💻 Code
+
+All controllers are written in C for PSIM. The first one builds as a DLL; paste the others into a C block.
+
+| Circuit | File |
+|---|---|
+| Buck, boost and buck-boost | [`converter_control.c`](code/converter_control.c) |
+| Single-phase full-bridge | [`single_phase_full_bridge.c`](code/single_phase_full_bridge.c) |
+| Single-phase boost PFC | [`single_phase_boost_pfc.c`](code/single_phase_boost_pfc.c) |
+| Single-phase 3-level | [`single_phase_3level.c`](code/single_phase_3level.c) |
+| Three-phase 2-level | [`three_phase_2level.c`](code/three_phase_2level.c) |
+| Vienna rectifier, without the fault checks | [`vienna_rectifier.c`](code/vienna_rectifier.c) |
 
 ## 🔍 About the numbers
 

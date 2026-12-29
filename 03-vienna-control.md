@@ -71,4 +71,6 @@ A switch can only be on or off, so the average over one 50 µs period does the w
 
 <img src="images/pwm.svg" width="100%" alt="An OFF ratio of 0.837 on a 316.6 V capacitor gives 264.9 V on average">
 
+The full controller is in [`vienna_rectifier.c`](code/vienna_rectifier.c).
+
 **Next:** [Software protection →](04-protection.md)
