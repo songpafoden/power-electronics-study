@@ -1,6 +1,6 @@
 /* Single-phase boost PFC (diode bridge + one switch), PSIM C block (3 inputs, 1 output)
    220 Vrms / 60 Hz in, 400 V out, 800 ohm load (about 200 W)
-   Inputs : 0 rectified input voltage |v_ac|   1 inductor current   2 output voltage
+   Inputs : 0 AC input voltage (the code uses its absolute value)   1 inductor current   2 output voltage
    Output : 0 MOSFET gate (1 = ON) */
 #include <Stdlib.h>
 #include <String.h>
