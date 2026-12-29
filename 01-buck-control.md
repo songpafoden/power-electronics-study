@@ -41,6 +41,6 @@ if (duty < 0.0) duty = 0.0;
 if (duty > 1.0) duty = 1.0;
 ```
 
-The control runs every 20 µs, but the comparison with the triangle wave runs at every simulation step. Otherwise the switching edges would land at the wrong time.
+The full version is in [`converter_control.c`](code/converter_control.c). The control runs every 20 µs, but the comparison with the triangle wave runs at every simulation step. Otherwise the switching edges would land at the wrong time.
 
 **Next:** [Boost and buck-boost control →](05-boost-and-buck-boost.md)

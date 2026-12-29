@@ -19,6 +19,8 @@ With the same 5 mH inductor and 2 kW load, moving from a 2-level rectifier to a 
 | 🛡️ | [Software protection](04-protection.md) | Six fault checks and what code cannot stop |
 | 🔌 | [First signals from a real DSP](06-dsp-gpio-toggle.md) | Timer interrupt on a TI F28377S, checked on an oscilloscope |
 
+**Code:** [one controller for buck, boost and buck-boost](code/converter_control.c), written in C for PSIM.
+
 ## 🔍 About the numbers
 
 The converter results are **simulation or hand calculation**, not hardware measurement. Only the DSP note was measured on a real chip. Values marked *calculated* did not come from PSIM.

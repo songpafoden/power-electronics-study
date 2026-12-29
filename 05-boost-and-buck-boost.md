@@ -45,6 +45,18 @@ A fast voltage loop would react to that dip in the wrong direction. That is a go
 
 The steps are not the same size, so this shows the behaviour, not a fair race. Voltage control was calmer but took roughly 10 ms to settle.
 
+## The code
+
+[`converter_control.c`](code/converter_control.c) runs all three converters in three modes: fixed duty, current control and voltage control. Only the capacitor value, the voltage-loop speed and the targets change.
+
+I rewrote it for this repository and checked all nine cases against a small switching model:
+
+| Check | PSIM | Rewritten code |
+|---|---|---|
+| Boost, lowest dip | ≈ 133 V | 133.4 V |
+| Boost, fixed-duty peak | ≈ 181 V | 180.7 V |
+| Buck-boost, 15 A target | ≈ 200 V | 200.2 V |
+
 ## What I would improve
 
 I kept the buck formula `duty = v_ref / v_in`. In these two circuits the output voltage also acts on the inductor, so the integral term has to make up the difference. Including the output voltage in the duty formula is the next thing to try.
