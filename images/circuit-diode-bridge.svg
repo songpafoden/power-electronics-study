@@ -39,5 +39,5 @@
 <path class="w" d="M625.0 197.0L625.0 218.8L618.0 222.4L632.0 229.8L618.0 237.1L632.0 244.4L618.0 251.8L632.0 259.1L625.0 262.8L625.0 284.5"/>
 <text x="642.0" y="245.8" class="v" text-anchor="start">1000 Ω</text>
 <path class="w" d="M555.0 284.5L485.0 284.5"/>
-<text x="20.0" y="424.0" class="s" text-anchor="start">Source: 311 V peak, 120 Hz. No controller: the diodes switch by themselves</text>
+<text x="20.0" y="424.0" class="s" text-anchor="start">Source: 311 V peak, 60 Hz. No controller: the diodes switch by themselves</text>
 </svg>
