@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" role="img" aria-label="Current distortion by rectifier" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Current distortion by rectifier</title><style>.t{font-size:20px;font-weight:700;fill:#191919}.l{font-size:15px;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.s{font-size:13px;fill:#666}.g{stroke:#e7e7e7}.a{stroke:#c2c2c2}.c{fill:none;stroke-width:2.5;stroke-linejoin:round}.n{stroke:#666;stroke-width:2;fill:none}</style><rect width="900" height="270" rx="14" fill="#fff" stroke="#e7e7e7"/>
+<text x="20" y="36" class="t" text-anchor="start">Input current distortion (THD) by rectifier</text>
+<text x="205" y="79" class="l" text-anchor="end">Single-phase full-bridge</text>
+<path fill="#257de0" d="M220 62h540a4 4 0 0 1 4 4v16a4 4 0 0 1 -4 4h-540z"/>
+<text x="774" y="79" class="b" text-anchor="start">≈ 17 %</text>
+<text x="205" y="121" class="l" text-anchor="end">Single-phase 3-level</text>
+<path fill="#257de0" d="M220 104h316a4 4 0 0 1 4 4v16a4 4 0 0 1 -4 4h-316z"/>
+<text x="550" y="121" class="b" text-anchor="start">≈ 10 %</text>
+<text x="205" y="163" class="l" text-anchor="end">Three-phase 2-level</text>
+<path fill="#257de0" d="M220 146h207.2a4 4 0 0 1 4 4v16a4 4 0 0 1 -4 4h-207.2z"/>
+<text x="441.2" y="163" class="b" text-anchor="start">6.6 %</text>
+<text x="205" y="205" class="l" text-anchor="end">Three-phase Vienna</text>
+<path fill="#257de0" d="M220 188h69.6a4 4 0 0 1 4 4v16a4 4 0 0 1 -4 4h-69.6z"/>
+<text x="303.6" y="205" class="b" text-anchor="start">2.3 %</text>
+<path d="M220 54L220 224" class="a"/>
+<text x="20" y="252" class="s" text-anchor="start">PSIM simulation, switching ripple included. Single-phase steps use different voltages, so compare the last two bars directly.</text>
+</svg>

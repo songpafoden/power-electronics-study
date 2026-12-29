@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 278" role="img" aria-label="Six steps from a diode bridge to a Vienna rectifier" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Six steps from a diode bridge to a Vienna rectifier</title><style>.t{font-size:20px;font-weight:700;fill:#191919}.l{font-size:15px;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.s{font-size:13px;fill:#666}.g{stroke:#e7e7e7}.a{stroke:#c2c2c2}.c{fill:none;stroke-width:2.5;stroke-linejoin:round}.n{stroke:#666;stroke-width:2;fill:none}</style><rect width="900" height="278" rx="14" fill="#fff" stroke="#e7e7e7"/>
+<text x="20" y="36" class="t" text-anchor="start">Six steps from a diode bridge to a Vienna rectifier</text>
+<rect x="20" y="58" width="268" height="72" rx="10" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="154" y="89" class="b" text-anchor="middle">1 · Diode bridge</text>
+<text x="154" y="111" class="s" text-anchor="middle">what the capacitor does</text>
+<path class="n" d="M293 94h16m-6 -6l6 6l-6 6"/>
+<rect x="316" y="58" width="268" height="72" rx="10" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="450" y="89" class="b" text-anchor="middle">2 · Boost PFC</text>
+<text x="450" y="111" class="s" text-anchor="middle">one switch shapes the current</text>
+<path class="n" d="M589 94h16m-6 -6l6 6l-6 6"/>
+<rect x="612" y="58" width="268" height="72" rx="10" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="746" y="89" class="b" text-anchor="middle">3 · Full-bridge PWM</text>
+<text x="746" y="111" class="s" text-anchor="middle">voltage loop + current loop</text>
+<path class="n" d="M746 134v13H154v11m-5 -6l5 6l5 -6"/>
+<rect x="20" y="164" width="268" height="72" rx="10" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="154" y="195" class="b" text-anchor="middle">4 · Single-phase 3-level</text>
+<text x="154" y="217" class="s" text-anchor="middle">half the switch voltage</text>
+<path class="n" d="M293 200h16m-6 -6l6 6l-6 6"/>
+<rect x="316" y="164" width="268" height="72" rx="10" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="450" y="195" class="b" text-anchor="middle">5 · Three-phase 2-level</text>
+<text x="450" y="217" class="s" text-anchor="middle">PLL and dq control</text>
+<path class="n" d="M589 200h16m-6 -6l6 6l-6 6"/>
+<rect x="612" y="164" width="268" height="72" rx="10" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="746" y="195" class="b" text-anchor="middle">6 · Three-phase Vienna</text>
+<text x="746" y="217" class="s" text-anchor="middle">three levels, neutral point</text>
+</svg>

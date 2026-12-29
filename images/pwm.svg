@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-label="PWM example at 264.9 volts" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>PWM example at 264.9 volts</title><style>.t{font-size:20px;font-weight:700;fill:#191919}.l{font-size:15px;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.s{font-size:13px;fill:#666}.g{stroke:#e7e7e7}.a{stroke:#c2c2c2}.c{fill:none;stroke-width:2.5;stroke-linejoin:round}.n{stroke:#666;stroke-width:2;fill:none}</style><rect width="900" height="330" rx="14" fill="#fff" stroke="#e7e7e7"/>
+<text x="20" y="36" class="t" text-anchor="start">PWM: the OFF time sets the average voltage</text>
+<path d="M80 170L740 170" class="a"/>
+<path d="M80 290L740 290" class="a"/>
+<text x="70" y="75" class="s" text-anchor="end">1</text>
+<text x="70" y="175" class="s" text-anchor="end">0</text>
+<path class="c" stroke="#257de0" d="M80 170L190 70L300 170L410 70L520 170L630 70L740 170"/><path class="c" stroke="#f47230" d="M80 86.3H740"/>
+<path class="c" stroke="#00b894" d="M80 290H172.1V230H207.9V290H392.1V230H427.9V290H612.1V230H647.9V290H740"/>
+<text x="750" y="91" class="l" text-anchor="start">OFF ratio 0.837</text>
+<text x="750" y="120" class="l" text-anchor="start">triangle carrier</text>
+<text x="750" y="245" class="l" text-anchor="start">switch ON</text>
+<text x="750" y="265" class="s" text-anchor="start">8.2 µs of 50 µs</text>
+<text x="80" y="315" class="s" text-anchor="start">Upper capacitor 316.6 V × 0.837 ≈ 264.9 V average</text>
+</svg>

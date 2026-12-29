@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-label="Three switching states of one Vienna phase" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Three switching states of one Vienna phase</title><style>.t{font-size:20px;font-weight:700;fill:#191919}.l{font-size:15px;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.s{font-size:13px;fill:#666}.g{stroke:#e7e7e7}.a{stroke:#c2c2c2}.c{fill:none;stroke-width:2.5;stroke-linejoin:round}.n{stroke:#666;stroke-width:2;fill:none}</style><rect width="900" height="330" rx="14" fill="#fff" stroke="#e7e7e7"/>
+<text x="20" y="36" class="t" text-anchor="start">One Vienna phase can make three voltages</text>
+<g transform="translate(20 0)">
+<text x="137" y="72" class="b" text-anchor="middle">Switch ON</text>
+<path d="M150 110L215 110" class="n"/>
+<text x="224" y="115" class="s" text-anchor="start">+350 V</text>
+<path d="M150 180L215 180" class="n"/>
+<text x="224" y="185" class="s" text-anchor="start">0 V</text>
+<path d="M150 250L215 250" class="n"/>
+<text x="224" y="255" class="s" text-anchor="start">−350 V</text>
+<path d="M20 180L70 180" class="n"/>
+<path d="M70 180L150 180" fill="none" stroke="#f47230" stroke-width="5" stroke-linecap="round"/><circle cx="70" cy="180" r="6" fill="#191919"/><circle cx="150" cy="180" r="6" fill="#f47230"/>
+<text x="66" y="204" class="b" text-anchor="middle">x</text>
+<text x="20" y="170" class="s" text-anchor="start">grid</text>
+<text x="137" y="288" class="b" text-anchor="middle">x = 0 V</text>
+<text x="137" y="310" class="s" text-anchor="middle">any current direction</text>
+</g>
+<g transform="translate(313 0)">
+<text x="137" y="72" class="b" text-anchor="middle">Switch OFF, current in</text>
+<path d="M150 110L215 110" class="n"/>
+<text x="224" y="115" class="s" text-anchor="start">+350 V</text>
+<path d="M150 180L215 180" class="n"/>
+<text x="224" y="185" class="s" text-anchor="start">0 V</text>
+<path d="M150 250L215 250" class="n"/>
+<text x="224" y="255" class="s" text-anchor="start">−350 V</text>
+<path d="M20 180L70 180" class="n"/>
+<path d="M70 180L150 110" fill="none" stroke="#f47230" stroke-width="5" stroke-linecap="round"/><circle cx="70" cy="180" r="6" fill="#191919"/><circle cx="150" cy="110" r="6" fill="#f47230"/>
+<text x="66" y="204" class="b" text-anchor="middle">x</text>
+<text x="20" y="170" class="s" text-anchor="start">grid</text>
+<text x="137" y="288" class="b" text-anchor="middle">x = +350 V</text>
+<text x="137" y="310" class="s" text-anchor="middle">upper diode conducts</text>
+</g>
+<g transform="translate(606 0)">
+<text x="137" y="72" class="b" text-anchor="middle">Switch OFF, current out</text>
+<path d="M150 110L215 110" class="n"/>
+<text x="224" y="115" class="s" text-anchor="start">+350 V</text>
+<path d="M150 180L215 180" class="n"/>
+<text x="224" y="185" class="s" text-anchor="start">0 V</text>
+<path d="M150 250L215 250" class="n"/>
+<text x="224" y="255" class="s" text-anchor="start">−350 V</text>
+<path d="M20 180L70 180" class="n"/>
+<path d="M70 180L150 250" fill="none" stroke="#f47230" stroke-width="5" stroke-linecap="round"/><circle cx="70" cy="180" r="6" fill="#191919"/><circle cx="150" cy="250" r="6" fill="#f47230"/>
+<text x="66" y="204" class="b" text-anchor="middle">x</text>
+<text x="20" y="170" class="s" text-anchor="start">grid</text>
+<text x="137" y="288" class="b" text-anchor="middle">x = −350 V</text>
+<text x="137" y="310" class="s" text-anchor="middle">lower diode conducts</text>
+</g>
+</svg>
