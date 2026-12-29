@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" role="img" aria-label="Two outputs swap between 0 and 3.3 volts every second" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Two outputs swap between 0 and 3.3 volts every second</title><style>.t{font-size:20px;font-weight:700;fill:#191919}.l{font-size:15px;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.s{font-size:13px;fill:#666}.g{stroke:#e7e7e7}.a{stroke:#c2c2c2}.c{fill:none;stroke-width:2.5;stroke-linejoin:round}.n{stroke:#666;stroke-width:2;fill:none}</style><rect width="900" height="310" rx="14" fill="#fff" stroke="#e7e7e7"/>
+<text x="20" y="36" class="t" text-anchor="start">Measured: two pins swap places every second</text>
+<text x="70" y="85" class="s" text-anchor="end">3.3 V</text>
+<text x="70" y="145" class="s" text-anchor="end">0 V</text>
+<text x="70" y="185" class="s" text-anchor="end">3.3 V</text>
+<text x="70" y="245" class="s" text-anchor="end">0 V</text>
+<path d="M80 140L725 140" class="g"/>
+<path d="M80 240L725 240" class="g"/>
+<path class="c" stroke="#257de0" d="M80 80H224V140H384V80H544V140H704V80H725"/>
+<path class="c" stroke="#f47230" d="M80 240H224V180H384V240H544V180H704V240H725"/>
+<text x="745" y="115" class="b" text-anchor="start">Output A</text>
+<text x="745" y="215" class="b" text-anchor="start">Output B</text>
+<path class="n" d="M226 262H382M226 257v10M382 257v10"/>
+<text x="304" y="284" class="l" text-anchor="middle">1 s</text>
+<text x="880" y="296" class="s" text-anchor="end">Redrawn from my oscilloscope capture, 500 ms per division</text>
+</svg>

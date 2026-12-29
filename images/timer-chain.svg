@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 172" role="img" aria-label="Who does the work: the timer counts, the interrupt toggles" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Who does the work: the timer counts, the interrupt toggles</title><style>.t{font-size:20px;font-weight:700;fill:#191919}.l{font-size:15px;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.s{font-size:13px;fill:#666}.g{stroke:#e7e7e7}.a{stroke:#c2c2c2}.c{fill:none;stroke-width:2.5;stroke-linejoin:round}.n{stroke:#666;stroke-width:2;fill:none}</style><rect width="900" height="172" rx="14" fill="#fff" stroke="#e7e7e7"/>
+<text x="20" y="36" class="t" text-anchor="start">Who does the work: the timer counts, the interrupt toggles</text>
+<rect x="20" y="58" width="194" height="72" rx="10" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="117" y="89" class="b" text-anchor="middle">Timer 0</text>
+<text x="117" y="111" class="s" text-anchor="middle">counts 200 MHz for 1 s</text>
+<path class="n" d="M219 94h16m-6 -6l6 6l-6 6"/>
+<rect x="242" y="58" width="194" height="72" rx="10" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="339" y="89" class="b" text-anchor="middle">Interrupt gates</text>
+<text x="339" y="111" class="s" text-anchor="middle">PIE, CPU, global</text>
+<path class="n" d="M441 94h16m-6 -6l6 6l-6 6"/>
+<rect x="464" y="58" width="194" height="72" rx="10" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="561" y="89" class="b" text-anchor="middle">Interrupt routine</text>
+<text x="561" y="111" class="s" text-anchor="middle">flips both outputs</text>
+<path class="n" d="M663 94h16m-6 -6l6 6l-6 6"/>
+<rect x="686" y="58" width="194" height="72" rx="10" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="783" y="89" class="b" text-anchor="middle">Acknowledge</text>
+<text x="783" y="111" class="s" text-anchor="middle">lets the next one in</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" role="img" aria-label="Output voltage against duty for buck, boost and buck-boost" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Output voltage against duty for buck, boost and buck-boost</title><style>.t{font-size:20px;font-weight:700;fill:#191919}.l{font-size:15px;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.s{font-size:13px;fill:#666}.g{stroke:#e7e7e7}.a{stroke:#c2c2c2}.c{fill:none;stroke-width:2.5;stroke-linejoin:round}.n{stroke:#666;stroke-width:2;fill:none}</style><rect width="900" height="350" rx="14" fill="#fff" stroke="#e7e7e7"/>
+<text x="20" y="36" class="t" text-anchor="start">One duty, three different output voltages</text>
+<path d="M80 290L680 290" class="a"/>
+<text x="70" y="295" class="s" text-anchor="end">0 V</text>
+<path d="M80 235L680 235" class="g"/>
+<text x="70" y="240" class="s" text-anchor="end">50 V</text>
+<path d="M80 180L680 180" class="g"/>
+<text x="70" y="185" class="s" text-anchor="end">100 V</text>
+<path d="M80 125L680 125" class="g"/>
+<text x="70" y="130" class="s" text-anchor="end">150 V</text>
+<path d="M80 70L680 70" class="g"/>
+<text x="70" y="75" class="s" text-anchor="end">200 V</text>
+<text x="80" y="310" class="s" text-anchor="middle">0</text>
+<text x="251.428" y="310" class="s" text-anchor="middle">0.2</text>
+<text x="422.856" y="310" class="s" text-anchor="middle">0.4</text>
+<text x="594.284" y="310" class="s" text-anchor="middle">0.6</text>
+<text x="380" y="334" class="s" text-anchor="middle">Duty (share of time the switch is on), 100 V input</text>
+<path class="c" stroke="#257de0" d="M80.0 290.0L86.0 289.2L92.0 288.5L98.0 287.7L104.0 286.9L110.0 286.1L116.0 285.4L122.0 284.6L128.0 283.8L134.0 283.1L140.0 282.3L146.0 281.5L152.0 280.8L158.0 280.0L164.0 279.2L170.0 278.4L176.0 277.7L182.0 276.9L188.0 276.1L194.0 275.4L200.0 274.6L206.0 273.8L212.0 273.1L218.0 272.3L224.0 271.5L230.0 270.8L236.0 270.0L242.0 269.2L248.0 268.4L254.0 267.7L260.0 266.9L266.0 266.1L272.0 265.4L278.0 264.6L284.0 263.8L290.0 263.1L296.0 262.3L302.0 261.5L308.0 260.7L314.0 260.0L320.0 259.2L326.0 258.4L332.0 257.7L338.0 256.9L344.0 256.1L350.0 255.4L356.0 254.6L362.0 253.8L368.0 253.0L374.0 252.3L380.0 251.5L386.0 250.7L392.0 250.0L398.0 249.2L404.0 248.4L410.0 247.7L416.0 246.9L422.0 246.1L428.0 245.3L434.0 244.6L440.0 243.8L446.0 243.0L452.0 242.3L458.0 241.5L464.0 240.7L470.0 239.9L476.0 239.2L482.0 238.4L488.0 237.6L494.0 236.9L500.0 236.1L506.0 235.3L512.0 234.6L518.0 233.8L524.0 233.0L530.0 232.2L536.0 231.5L542.0 230.7L548.0 229.9L554.0 229.2L560.0 228.4L566.0 227.6L572.0 226.9L578.0 226.1L584.0 225.3L590.0 224.6L596.0 223.8L602.0 223.0L608.0 222.2L614.0 221.5L620.0 220.7L626.0 219.9L632.0 219.2L638.0 218.4L644.0 217.6L650.0 216.8L656.0 216.1L662.0 215.3L668.0 214.5L674.0 213.8L680.0 213.0"/>
+<path class="c" stroke="#f47230" d="M80.0 180.0L84.3 179.4L88.6 178.9L92.9 178.3L97.1 177.8L101.4 177.2L105.7 176.6L110.0 176.0L114.3 175.4L118.6 174.8L122.9 174.2L127.1 173.6L131.4 173.0L135.7 172.4L140.0 171.7L144.3 171.1L148.6 170.4L152.9 169.8L157.1 169.1L161.4 168.5L165.7 167.8L170.0 167.1L174.3 166.4L178.6 165.7L182.9 165.0L187.1 164.3L191.4 163.6L195.7 162.8L200.0 162.1L204.3 161.3L208.6 160.6L212.9 159.8L217.1 159.0L221.4 158.3L225.7 157.5L230.0 156.7L234.3 155.9L238.6 155.0L242.9 154.2L247.1 153.4L251.4 152.5L255.7 151.6L260.0 150.8L264.3 149.9L268.6 149.0L272.9 148.1L277.1 147.1L281.4 146.2L285.7 145.3L290.0 144.3L294.3 143.3L298.6 142.3L302.9 141.4L307.1 140.3L311.4 139.3L315.7 138.3L320.0 137.2L324.3 136.2L328.6 135.1L332.9 134.0L337.1 132.9L341.4 131.7L345.7 130.6L350.0 129.4L354.3 128.2L358.6 127.0L362.9 125.8L367.1 124.6L371.4 123.3L375.7 122.1L380.0 120.8L384.3 119.5L388.6 118.1L392.9 116.8L397.1 115.4L401.4 114.0L405.7 112.6L410.0 111.1L414.3 109.7L418.6 108.2L422.9 106.7L427.1 105.1L431.4 103.6L435.7 102.0L440.0 100.3L444.3 98.7L448.6 97.0L452.9 95.3L457.1 93.6L461.4 91.8L465.7 90.0L470.0 88.2L474.3 86.3L478.6 84.4L482.9 82.5L487.1 80.5L491.4 78.5L495.7 76.4L500.0 74.3L504.3 72.2L508.6 70.0"/>
+<path class="c" stroke="#00b894" d="M80.0 290.0L85.7 289.3L91.4 288.5L97.1 287.8L102.9 287.0L108.6 286.2L114.3 285.4L120.0 284.6L125.7 283.8L131.4 283.0L137.1 282.1L142.9 281.3L148.6 280.4L154.3 279.6L160.0 278.7L165.7 277.8L171.4 276.9L177.1 275.9L182.9 275.0L188.6 274.0L194.3 273.1L200.0 272.1L205.7 271.1L211.4 270.1L217.1 269.0L222.9 268.0L228.6 266.9L234.3 265.9L240.0 264.8L245.7 263.6L251.4 262.5L257.1 261.3L262.9 260.2L268.6 259.0L274.3 257.8L280.0 256.5L285.7 255.3L291.4 254.0L297.1 252.7L302.9 251.4L308.6 250.0L314.3 248.6L320.0 247.2L325.7 245.8L331.4 244.3L337.1 242.9L342.9 241.3L348.6 239.8L354.3 238.2L360.0 236.6L365.7 235.0L371.4 233.3L377.1 231.6L382.9 229.9L388.6 228.1L394.3 226.3L400.0 224.5L405.7 222.6L411.4 220.7L417.1 218.7L422.9 216.7L428.6 214.6L434.3 212.5L440.0 210.3L445.7 208.1L451.4 205.9L457.1 203.6L462.9 201.2L468.6 198.8L474.3 196.3L480.0 193.7L485.7 191.1L491.4 188.5L497.1 185.7L502.9 182.9L508.6 180.0L514.3 177.0L520.0 174.0L525.7 170.8L531.4 167.6L537.1 164.3L542.9 160.9L548.6 157.4L554.3 153.7L560.0 150.0L565.7 146.2L571.4 142.2L577.1 138.1L582.9 133.9L588.6 129.5L594.3 125.0L600.0 120.3L605.7 115.5L611.4 110.5L617.1 105.4L622.9 100.0L628.6 94.4L634.3 88.7L640.0 82.7L645.7 76.5L651.4 70.0"/>
+<circle cx="251.428" cy="268" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="422.856" cy="246" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="594.284" cy="224" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="251.428" cy="152.5" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="337.142" cy="132.7" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="422.856" cy="106.3" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="422.856" cy="216.3" r="6" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="508.57" cy="180" r="6" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="594.284" cy="125" r="6" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="716" cy="80" r="6" fill="#f47230"/>
+<text x="730" y="85" class="b" text-anchor="start">Boost</text>
+<text x="730" y="105" class="s" text-anchor="start">only up</text>
+<circle cx="716" cy="142" r="6" fill="#00b894"/>
+<text x="730" y="147" class="b" text-anchor="start">Buck-boost</text>
+<text x="730" y="167" class="s" text-anchor="start">down or up, sign flips</text>
+<circle cx="716" cy="204" r="6" fill="#257de0"/>
+<text x="730" y="209" class="b" text-anchor="start">Buck</text>
+<text x="730" y="229" class="s" text-anchor="start">only down</text>
+<text x="710" y="276" class="s" text-anchor="start">lines: ideal formula</text>
+<text x="710" y="294" class="s" text-anchor="start">dots: read from PSIM</text>
+</svg>
