@@ -1,6 +1,6 @@
 # 🛡️ Software protection
 
-I added six fault checks to the Vienna controller without changing the power circuit.
+I added six fault checks to the Vienna controller without changing the [power circuit](03-vienna-control.md#the-circuit). The [controller in this repository](code/vienna_rectifier.c) does not include these checks.
 
 <img src="images/protection.svg" width="100%" alt="Measure, compare, latch the fault code and turn all switches off">
 

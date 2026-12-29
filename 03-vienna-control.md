@@ -4,6 +4,12 @@
 
 <img src="images/control-chain.svg" width="100%" alt="Eight control steps from phase voltages to PWM">
 
+## The circuit
+
+<img src="images/circuit-vienna.svg" width="100%" alt="Vienna rectifier circuit: three 5 mH inductors, six diodes, three bidirectional switches, two 2 mF capacitors and a 245 ohm load">
+
+The purple labels are the pins used in [`vienna_rectifier.c`](code/vienna_rectifier.c).
+
 ## 1. One phase, three voltages
 
 Turning the switch on connects the phase to 0 V. Turning it off lets a diode conduct, and the **direction of the current** decides which one.
@@ -70,7 +76,5 @@ v_zero = -0.5 * (v_max + v_min) - k_np * (v_up - v_low);
 A switch can only be on or off, so the average over one 50 µs period does the work.
 
 <img src="images/pwm.svg" width="100%" alt="An OFF ratio of 0.837 on a 316.6 V capacitor gives 264.9 V on average">
-
-The full controller is in [`vienna_rectifier.c`](code/vienna_rectifier.c).
 
 **Next:** [Software protection →](04-protection.md)

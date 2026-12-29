@@ -12,6 +12,12 @@ After the [buck converter](01-buck-control.md), I moved the same inductor, switc
 
 Buck-boost voltages below are magnitudes. Both circuits use 100 V in, 1 mH, 10 µF, a 40 Ω load and 50 kHz switching.
 
+<img src="images/circuit-boost.svg" width="100%" alt="Boost converter circuit: 100 V source, 1 mH inductor, MOSFET to ground, diode, 10 uF capacitor and 40 ohm load">
+
+<img src="images/circuit-buck-boost.svg" width="100%" alt="Buck-boost converter circuit: 100 V source, MOSFET, 1 mH inductor to ground, reversed diode, 10 uF capacitor and 40 ohm load">
+
+The purple labels are the pins used in the [code](code/converter_control.c).
+
 ## Controlling current does not fix the voltage
 
 With only the current loop, the output lands wherever the load puts it. Power balance predicts that voltage well:

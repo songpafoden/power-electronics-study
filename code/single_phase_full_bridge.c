@@ -1,5 +1,5 @@
 /* Single-phase full-bridge PWM rectifier, PSIM C block (3 inputs, 5 outputs)
-   220 Vrms / 60 Hz in, 400 V DC out, L = 20 mH, C = 560 uF, R = 800 ohm
+   220 Vrms / 60 Hz in, 400 V DC out, L = 20 mH, C = 1 mF, R = 800 ohm
    Inputs : 0 grid voltage   1 grid current   2 DC output voltage
    Outputs: 0 left upper   1 right upper   2 left lower   3 right lower   4 voltage target */
 #include <Stdlib.h>

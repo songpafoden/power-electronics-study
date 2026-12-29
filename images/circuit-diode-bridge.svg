@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 442" role="img" aria-label="Circuit diagram: Diode bridge with a resistive load" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Circuit diagram: Diode bridge with a resistive load</title><style>.t{font-size:20px;font-weight:700;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.s{font-size:13px;fill:#666}.v{font-size:13px;font-weight:600;fill:#191919}.q{font-size:12px;font-weight:600;fill:#7b3f94}.w{fill:none;stroke:#191919;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}.k{stroke-width:2.6}.f{fill:#191919;stroke:#191919}.p{fill:none;stroke:#bf8bd3;stroke-width:1.8}.h{fill:#fff}.dash{stroke-dasharray:4 3}.m{fill:#fff;stroke:#bf8bd3;stroke-width:1.8}</style><rect width="900" height="442" rx="14" fill="#fff" stroke="#e7e7e7"/>
+<text x="20" y="36" class="t">Diode bridge with a resistive load</text>
+<path class="w" d="M380.0 92.0L380.0 109.5"/>
+<path class="w" d="M467.5 354.5L467.5 372.0"/>
+<path class="w" d="M467.5 372.0L380.0 372.0"/>
+<path class="w" d="M275.0 92.0L380.0 92.0"/>
+<path class="w" d="M380.0 92.0L467.5 92.0"/>
+<path class="w" d="M275.0 372.0L380.0 372.0"/>
+<path class="w" d="M380.0 197.0L380.0 284.5"/>
+<path class="w" d="M467.5 179.5L467.5 267.0"/>
+<path class="w" d="M275.0 179.5L275.0 197.0"/>
+<path class="w" d="M275.0 284.5L275.0 302.0"/>
+<path class="w" d="M380.0 284.5L485.0 284.5"/>
+<path class="w" d="M555.0 284.5L625.0 284.5"/>
+<path class="w" d="M625.0 197.0L625.0 179.5"/>
+<path class="w" d="M467.5 179.5L625.0 179.5"/>
+<path class="w" d="M275.0 179.5L275.0 92.0"/>
+<path class="w" d="M275.0 302.0L275.0 372.0"/>
+<circle cx="467.5" cy="179.5" r="3.2" fill="#191919"/>
+<circle cx="380.0" cy="284.5" r="3.2" fill="#191919"/>
+<circle cx="380.0" cy="92.0" r="3.2" fill="#191919"/>
+<circle cx="380.0" cy="372.0" r="3.2" fill="#191919"/>
+<path class="w" d="M467.5 92.0L467.5 179.5"/>
+<path class="f" d="M476.5 127.8L458.5 127.8L467.5 143.8Z"/>
+<path class="w k" d="M476.5 143.8L458.5 143.8"/>
+<path class="w" d="M467.5 354.5L467.5 267.0"/>
+<path class="f" d="M458.5 318.8L476.5 318.8L467.5 302.8Z"/>
+<path class="w k" d="M458.5 302.8L476.5 302.8"/>
+<path class="w" d="M380.0 284.5L380.0 372.0"/>
+<path class="f" d="M389.0 320.2L371.0 320.2L380.0 336.2Z"/>
+<path class="w k" d="M389.0 336.2L371.0 336.2"/>
+<path class="w" d="M380.0 197.0L380.0 109.5"/>
+<path class="f" d="M371.0 161.2L389.0 161.2L380.0 145.2Z"/>
+<path class="w k" d="M371.0 145.2L389.0 145.2"/>
+<path class="w" d="M275.0 197.0L275.0 221.8"/>
+<path class="w" d="M275.0 259.8L275.0 284.5"/>
+<circle cx="275.0" cy="240.8" r="19.0" class="w h"/>
+<path class="w" d="M265.0 240.8q5 -11 10 0t10 0"/>
+<path class="w" d="M625.0 197.0L625.0 218.8L618.0 222.4L632.0 229.8L618.0 237.1L632.0 244.4L618.0 251.8L632.0 259.1L625.0 262.8L625.0 284.5"/>
+<text x="642.0" y="245.8" class="v" text-anchor="start">1000 Ω</text>
+<path class="w" d="M555.0 284.5L485.0 284.5"/>
+<text x="20.0" y="424.0" class="s" text-anchor="start">Source: 311 V peak, 120 Hz. No controller: the diodes switch by themselves</text>
+</svg>

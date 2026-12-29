@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 342" role="img" aria-label="Circuit diagram: Buck converter" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Circuit diagram: Buck converter</title><style>.t{font-size:20px;font-weight:700;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.s{font-size:13px;fill:#666}.v{font-size:13px;font-weight:600;fill:#191919}.q{font-size:12px;font-weight:600;fill:#7b3f94}.w{fill:none;stroke:#191919;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}.k{stroke-width:2.6}.f{fill:#191919;stroke:#191919}.p{fill:none;stroke:#bf8bd3;stroke-width:1.8}.h{fill:#fff}.dash{stroke-dasharray:4 3}.m{fill:#fff;stroke:#bf8bd3;stroke-width:1.8}</style><rect width="900" height="342" rx="14" fill="#fff" stroke="#e7e7e7"/>
+<text x="20" y="36" class="t">Buck converter</text>
+<path class="w" d="M173.3 152.2L173.3 92.0"/>
+<path class="w" d="M221.4 152.2L221.4 92.0"/>
+<path class="w" d="M173.3 212.3L173.3 272.5"/>
+<path class="w" d="M221.4 212.3L221.4 272.5"/>
+<path class="w" d="M125.2 176.2L125.2 92.0"/>
+<path class="w" d="M125.2 92.0L173.3 92.0"/>
+<path class="w" d="M125.2 200.3L125.2 272.5"/>
+<path class="w" d="M125.2 272.5L173.3 272.5"/>
+<path class="w" d="M173.3 92.0L221.4 92.0"/>
+<path class="w" d="M173.3 272.5L221.4 272.5"/>
+<path class="w" d="M221.4 92.0L269.5 92.0"/>
+<path class="w" d="M329.7 92.0L389.8 92.0"/>
+<path class="w" d="M389.8 92.0L389.8 152.2"/>
+<path class="w" d="M221.4 272.5L389.8 272.5"/>
+<path class="w" d="M389.8 272.5L389.8 212.3"/>
+<path class="w" d="M389.8 92.0L413.9 92.0"/>
+<path class="w" d="M474.1 92.0L486.1 92.0"/>
+<path class="w" d="M534.2 92.0L582.3 92.0"/>
+<path class="w" d="M582.3 92.0L582.3 152.2"/>
+<path class="w" d="M389.8 272.5L582.3 272.5"/>
+<path class="w" d="M582.3 272.5L582.3 212.3"/>
+<path class="w" d="M582.3 92.0L690.6 92.0"/>
+<path class="w" d="M690.6 92.0L690.6 152.2"/>
+<path class="w" d="M582.3 272.5L690.6 272.5"/>
+<path class="w" d="M690.6 272.5L690.6 212.3"/>
+<path class="w" d="M690.6 92.0L774.8 92.0"/>
+<path class="w" d="M774.8 92.0L774.8 176.2"/>
+<path class="w" d="M690.6 272.5L774.8 272.5"/>
+<path class="w" d="M774.8 272.5L774.8 200.3"/>
+<circle cx="389.8" cy="92.0" r="3.2" fill="#191919"/>
+<circle cx="582.3" cy="272.5" r="3.2" fill="#191919"/>
+<circle cx="690.6" cy="272.5" r="3.2" fill="#191919"/>
+<circle cx="582.3" cy="92.0" r="3.2" fill="#191919"/>
+<circle cx="690.6" cy="92.0" r="3.2" fill="#191919"/>
+<circle cx="221.4" cy="272.5" r="3.2" fill="#191919"/>
+<circle cx="173.3" cy="272.5" r="3.2" fill="#191919"/>
+<circle cx="221.4" cy="92.0" r="3.2" fill="#191919"/>
+<circle cx="173.3" cy="92.0" r="3.2" fill="#191919"/>
+<circle cx="389.8" cy="272.5" r="3.2" fill="#191919"/>
+<path class="p" d="M125.2 188.2L65.0 188.2"/>
+<path class="w" d="M125.2 176.2L125.2 200.3"/>
+<circle cx="125.2" cy="188.2" r="9" class="m"/>
+<text x="125.2" y="192.8" class="q" text-anchor="middle">V</text>
+<path class="p" d="M774.8 188.2L835.0 188.2"/>
+<path class="w" d="M774.8 176.2L774.8 200.3"/>
+<circle cx="774.8" cy="188.2" r="9" class="m"/>
+<text x="774.8" y="192.8" class="q" text-anchor="middle">V</text>
+<path class="w" d="M173.3 152.2L173.3 163.2"/>
+<path class="w" d="M173.3 201.2L173.3 212.3"/>
+<circle cx="173.3" cy="182.2" r="19.0" class="w h"/>
+<text x="173.3" y="179.2" class="b" text-anchor="middle">+</text>
+<text x="173.3" y="195.2" class="b" text-anchor="middle">−</text>
+<path class="w" d="M221.4 152.2L221.4 178.2"/>
+<path class="w" d="M221.4 186.2L221.4 212.3"/>
+<path class="w k" d="M234.4 178.2L208.4 178.2"/>
+<path class="w k" d="M234.4 186.2L208.4 186.2"/>
+<text x="238.4" y="187.2" class="v" text-anchor="start">100 µF</text>
+<path class="w" d="M269.5 92.0L281.6 92.0L281.6 102.1"/>
+<path class="w" d="M329.7 92.0L317.7 92.0L317.7 102.1"/>
+<path class="w k" d="M277.6 102.1L321.7 102.1"/>
+<path class="w k" d="M281.6 107.1L317.7 107.1"/>
+<path class="p" d="M305.6 107.1L305.6 116.1"/>
+<path class="w" d="M281.6 92.0L281.6 80.0L317.7 80.0L317.7 92.0"/>
+<path class="f" d="M305.6 74.0L305.6 86.0L294.6 80.0Z"/>
+<path class="w" d="M294.6 74.0L294.6 86.0"/>
+<path class="p" d="M305.6 152.2L305.6 116.1"/>
+<path class="w" d="M389.8 212.3L389.8 152.2"/>
+<path class="f" d="M380.8 190.2L398.8 190.2L389.8 174.2Z"/>
+<path class="w k" d="M380.8 174.2L398.8 174.2"/>
+<path class="w" d="M413.9 92.0L418.0 92.0"/>
+<path class="w" d="M470.0 92.0L474.1 92.0"/>
+<path class="w" d="M418.0 92.0A6.5 6.5 0 0 1 431.0 92.0A6.5 6.5 0 0 1 444.0 92.0A6.5 6.5 0 0 1 457.0 92.0A6.5 6.5 0 0 1 470.0 92.0"/>
+<text x="444.0" y="78.0" class="v" text-anchor="middle">1 mH</text>
+<path class="w" d="M486.1 92.0L534.2 92.0"/>
+<path class="p" d="M510.2 92.0L510.2 118.0"/>
+<circle cx="510.2" cy="92.0" r="9" class="m"/>
+<text x="510.2" y="96.5" class="q" text-anchor="middle">A</text>
+<path class="w" d="M582.3 152.2L582.3 178.2"/>
+<path class="w" d="M582.3 186.2L582.3 212.3"/>
+<path class="w k" d="M595.3 178.2L569.3 178.2"/>
+<path class="w k" d="M595.3 186.2L569.3 186.2"/>
+<text x="599.3" y="187.2" class="v" text-anchor="start">100 µF</text>
+<path class="w" d="M690.6 152.2L690.6 160.2L683.6 163.9L697.6 171.2L683.6 178.6L697.6 185.9L683.6 193.2L697.6 200.6L690.6 204.2L690.6 212.3"/>
+<text x="707.6" y="187.2" class="v" text-anchor="start">10 Ω</text>
+<path class="w" d="M173.3 272.5v8m-11 0h22m-18 5h14m-10 5h6"/>
+<rect x="42.0" y="179.2" width="46.0" height="18" rx="9" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="65.0" y="192.8" class="q" text-anchor="middle">in[1]</text>
+<rect x="279.0" y="143.2" width="53.2" height="18" rx="9" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="305.6" y="156.7" class="q" text-anchor="middle">out[0]</text>
+<rect x="812.0" y="179.2" width="46.0" height="18" rx="9" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="835.0" y="192.8" class="q" text-anchor="middle">in[3]</text>
+<rect x="487.2" y="109.0" width="46.0" height="18" rx="9" fill="#f3e8f7" stroke="#bf8bd3"/>
+<text x="510.2" y="122.5" class="q" text-anchor="middle">in[2]</text>
+<text x="20.0" y="324.5" class="s" text-anchor="start">Source: 100 V DC. in[0]: triangle wave, 0 to 1, 50 kHz (not drawn)</text>
+</svg>

@@ -4,6 +4,46 @@ A rectifier turns AC into DC. A good one also draws a clean sine-wave current fr
 
 <img src="images/roadmap.svg" width="100%" alt="Six rectifier steps from a diode bridge to a three-phase Vienna rectifier">
 
+## The circuits
+
+Purple labels are the C block pins, so `in[0]` in a drawing is `in[0]` in its code.
+
+### 1. Diode bridge
+
+Four diodes turn AC into DC. There is nothing to control, so there is no code.
+
+<img src="images/circuit-diode-bridge.svg" width="100%" alt="Four diodes feeding a resistor">
+
+### 2. Boost PFC
+
+One switch after the bridge shapes the input current. Code: [`single_phase_boost_pfc.c`](code/single_phase_boost_pfc.c)
+
+<img src="images/circuit-single-phase-boost-pfc.svg" width="100%" alt="Diode bridge followed by a boost converter with one switch">
+
+### 3. Full-bridge PWM
+
+Four switches replace the diodes. Code: [`single_phase_full_bridge.c`](code/single_phase_full_bridge.c)
+
+<img src="images/circuit-single-phase-full-bridge.svg" width="100%" alt="Four MOSFETs in a full bridge with a 20 mH input inductor">
+
+### 4. Single-phase 3-level
+
+One bidirectional switch connects the input to the middle of two capacitors. Code: [`single_phase_3level.c`](code/single_phase_3level.c)
+
+<img src="images/circuit-single-phase-3level.svg" width="100%" alt="Two diodes, one bidirectional switch and two capacitors in series">
+
+### 5. Three-phase 2-level
+
+Six switches in three legs. Code: [`three_phase_2level.c`](code/three_phase_2level.c)
+
+<img src="images/circuit-three-phase-2level.svg" width="100%" alt="Six MOSFETs in three legs with 5 mH input inductors">
+
+### 6. Vienna
+
+One bidirectional switch per phase, connected to the middle of two capacitors. Code: [`vienna_rectifier.c`](code/vienna_rectifier.c)
+
+<img src="images/circuit-vienna.svg" width="100%" alt="Six diodes, three bidirectional switches and two capacitors in series">
+
 ## Results
 
 | | Single-phase full-bridge | Single-phase 3-level | Three-phase 2-level | **Vienna** |
@@ -32,7 +72,5 @@ A rectifier turns AC into DC. A good one also draws a clean sine-wave current fr
 A bigger inductor is cleaner, but also larger and heavier. The 5 mH row is from PSIM; the other two are *calculated*.
 
 **There is a price.** The Vienna rectifier sends power only from grid to load, and its two output capacitors must be kept in balance.
-
-**Code:** [full-bridge](code/single_phase_full_bridge.c) · [boost PFC](code/single_phase_boost_pfc.c) · [single-phase 3-level](code/single_phase_3level.c) · [three-phase 2-level](code/three_phase_2level.c) · [Vienna](code/vienna_rectifier.c)
 
 **Next:** [Vienna rectifier control →](03-vienna-control.md)

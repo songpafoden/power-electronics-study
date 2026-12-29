@@ -4,6 +4,12 @@ A buck converter lowers a DC voltage. I built it in three steps in PSIM with a C
 
 <img src="images/buck-loops.svg" width="100%" alt="Voltage PI, current PI, duty limit and PWM switch in series">
 
+## The circuit
+
+<img src="images/circuit-buck.svg" width="100%" alt="Buck converter circuit: 100 V source, MOSFET, diode, 1 mH inductor, 100 uF capacitor and 10 ohm load">
+
+The purple labels are the C block pins: `in[...]` is measured, `out[0]` drives the switch. They match the [code](code/converter_control.c).
+
 ## Why two loops?
 
 - The **voltage loop** decides how much current is needed.

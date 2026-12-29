@@ -23,14 +23,15 @@ With the same 5 mH inductor and 2 kW load, moving from a 2-level rectifier to a 
 
 All controllers are written in C for PSIM. The first one builds as a DLL; paste the others into a C block.
 
-| Circuit | File |
-|---|---|
-| Buck, boost and buck-boost | [`converter_control.c`](code/converter_control.c) |
-| Single-phase full-bridge | [`single_phase_full_bridge.c`](code/single_phase_full_bridge.c) |
-| Single-phase boost PFC | [`single_phase_boost_pfc.c`](code/single_phase_boost_pfc.c) |
-| Single-phase 3-level | [`single_phase_3level.c`](code/single_phase_3level.c) |
-| Three-phase 2-level | [`three_phase_2level.c`](code/three_phase_2level.c) |
-| Vienna rectifier, without the fault checks | [`vienna_rectifier.c`](code/vienna_rectifier.c) |
+| Circuit | Drawing | Code |
+|---|---|---|
+| Diode bridge | [circuit](images/circuit-diode-bridge.svg) | not needed |
+| Buck, boost and buck-boost | [buck](images/circuit-buck.svg), [boost](images/circuit-boost.svg), [buck-boost](images/circuit-buck-boost.svg) | [`converter_control.c`](code/converter_control.c) |
+| Single-phase full-bridge | [circuit](images/circuit-single-phase-full-bridge.svg) | [`single_phase_full_bridge.c`](code/single_phase_full_bridge.c) |
+| Single-phase boost PFC | [circuit](images/circuit-single-phase-boost-pfc.svg) | [`single_phase_boost_pfc.c`](code/single_phase_boost_pfc.c) |
+| Single-phase 3-level | [circuit](images/circuit-single-phase-3level.svg) | [`single_phase_3level.c`](code/single_phase_3level.c) |
+| Three-phase 2-level | [circuit](images/circuit-three-phase-2level.svg) | [`three_phase_2level.c`](code/three_phase_2level.c) |
+| Vienna rectifier, without the fault checks | [circuit](images/circuit-vienna.svg) | [`vienna_rectifier.c`](code/vienna_rectifier.c) |
 
 ## 🔍 About the numbers
 
